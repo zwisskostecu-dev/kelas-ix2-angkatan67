@@ -1,0 +1,6 @@
+{
+  "name": "Portal Kelas IX.2 — Angkatan 67",
+  "description": "Portal kelas dan buku kenangan digital interaktif Kelas IX.2 Angkatan 67 (Tahun Ajaran 2026/2027) bergaya iOS Liquid Glass dengan keamanan sisi klien ketat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

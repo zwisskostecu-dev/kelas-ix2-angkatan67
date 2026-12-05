@@ -1,0 +1,320 @@
+============================================================
+DATA LENGKAP JADWAL PELAJARAN SEMESTER 1 & JADWAL PIKET IX.2
+ANGKATAN 67 | TAHUN PELAJARAN 2026/2027
+============================================================
+
+BAGIAN 1: JADWAL PELAJARAN (ROSTER IX.2)
+------------------------------------------------------------
+
+[SENIN]
+- 07.15 - 08.00 : Upacara (kegiatan)
+- 08.00 - 10.00 : Bhs. Inggris (mapel)
+- 10.00 - 10.30 : Istirahat 1 (istirahat)
+- 10.30 - 11.50 : Bhs. Indonesia (mapel)
+- 11.50 - 12.30 : Istirahat 2 (istirahat)
+- 12.30 - 13.10 : Bhs. Indonesia (mapel)
+
+[SELASA]
+- 07.30 - 08.50 : PPKn (mapel)
+- 08.50 - 10.10 : Agama (mapel)
+- 10.10 - 10.40 : Istirahat 1 (istirahat)
+- 10.40 - 12.00 : IPA (mapel)
+- 12.00 - 12.30 : Istirahat 2 (istirahat)
+- 12.30 - 13.50 : SBDY (mapel)
+
+[RABU]
+- 07.00 - 07.30 : Rabu Macca (kegiatan)
+- 07.30 - 08.50 : Matematika (mapel)
+- 08.50 - 10.10 : Prakarya (mapel)
+- 10.10 - 10.40 : Istirahat 1 (istirahat)
+- 10.40 - 12.00 : IPS (mapel)
+- 12.00 - 12.30 : Istirahat 2 (istirahat)
+- 12.30 - 13.10 : IPS (mapel)
+
+[KAMIS]
+- 07.30 - 09.30 : Kokurikuler (kegiatan)
+- 09.30 - 10.10 : IPA (mapel)
+- 10.10 - 10.40 : Istirahat 1 (istirahat)
+- 10.40 - 11.20 : IPA (mapel)
+- 11.20 - 12.00 : Matematika (mapel)
+- 12.00 - 12.30 : Istirahat 2 (istirahat)
+- 12.30 - 13.10 : Matematika (mapel)
+
+[JUMAT]
+- 07.00 - 07.30 : Literasi Agama (kegiatan)
+- 07.30 - 09.30 : Kokurikuler (kegiatan)
+- 09.30 - 10.00 : Istirahat (istirahat)
+- 10.00 - 11.20 : Bhs. Indonesia (mapel)
+
+[SABTU]
+- 07.00 - 07.30 : Senam (kegiatan)
+- 07.30 - 08.50 : PJOK (mapel)
+- 08.50 - 10.10 : Informatika (mapel)
+- 10.10 - 10.30 : Istirahat 1 (istirahat)
+- 10.30 - 11.50 : Kokurikuler (kegiatan)
+- 11.50 - 12.30 : Istirahat 2 (istirahat)
+- 12.30 - 13.50 : Kokurikuler (kegiatan)
+
+------------------------------------------------------------
+BAGIAN 2: JADWAL PIKET KEBERSIHAN KELAS IX.2 (31 SISWA AKTIF)
+------------------------------------------------------------
+- Senin  : Azlina, Laila, Hanif, Rafi, Kila
+- Selasa : Farah, Nakica, Sakira, Lihun
+- Rabu   : Haura, Naella, Fais, Fatur, Amanda, Najwa
+- Kamis  : Zahira, Adam, Hana, Fikri, Ibas
+- Jumat  : Keysha, Keyza, Farez, Fajrin, Aufar
+- Sabtu  : Lulu, April, Fariz, Isran, Astrid, Fadel
+
+------------------------------------------------------------
+FORMAT DATA JSON TERSTRUKTUR (UNTUK AI STUDIO)
+------------------------------------------------------------
+{
+  "kelas": "IX.2",
+  "angkatan": "67",
+  "semester": "Semester I (Ganjil)",
+  "tahun_pelajaran": "2026/2027",
+  "jadwal_pelajaran": {
+    "Senin": [
+      {
+        "waktu": "07.15 - 08.00",
+        "kegiatan": "Upacara",
+        "tipe": "kegiatan"
+      },
+      {
+        "waktu": "08.00 - 10.00",
+        "kegiatan": "Bhs. Inggris",
+        "tipe": "mapel"
+      },
+      {
+        "waktu": "10.00 - 10.30",
+        "kegiatan": "Istirahat 1",
+        "tipe": "istirahat"
+      },
+      {
+        "waktu": "10.30 - 11.50",
+        "kegiatan": "Bhs. Indonesia",
+        "tipe": "mapel"
+      },
+      {
+        "waktu": "11.50 - 12.30",
+        "kegiatan": "Istirahat 2",
+        "tipe": "istirahat"
+      },
+      {
+        "waktu": "12.30 - 13.10",
+        "kegiatan": "Bhs. Indonesia",
+        "tipe": "mapel"
+      }
+    ],
+    "Selasa": [
+      {
+        "waktu": "07.30 - 08.50",
+        "kegiatan": "PPKn",
+        "tipe": "mapel"
+      },
+      {
+        "waktu": "08.50 - 10.10",
+        "kegiatan": "Agama",
+        "tipe": "mapel"
+      },
+      {
+        "waktu": "10.10 - 10.40",
+        "kegiatan": "Istirahat 1",
+        "tipe": "istirahat"
+      },
+      {
+        "waktu": "10.40 - 12.00",
+        "kegiatan": "IPA",
+        "tipe": "mapel"
+      },
+      {
+        "waktu": "12.00 - 12.30",
+        "kegiatan": "Istirahat 2",
+        "tipe": "istirahat"
+      },
+      {
+        "waktu": "12.30 - 13.50",
+        "kegiatan": "SBDY",
+        "tipe": "mapel"
+      }
+    ],
+    "Rabu": [
+      {
+        "waktu": "07.00 - 07.30",
+        "kegiatan": "Rabu Macca",
+        "tipe": "kegiatan"
+      },
+      {
+        "waktu": "07.30 - 08.50",
+        "kegiatan": "Matematika",
+        "tipe": "mapel"
+      },
+      {
+        "waktu": "08.50 - 10.10",
+        "kegiatan": "Prakarya",
+        "tipe": "mapel"
+      },
+      {
+        "waktu": "10.10 - 10.40",
+        "kegiatan": "Istirahat 1",
+        "tipe": "istirahat"
+      },
+      {
+        "waktu": "10.40 - 12.00",
+        "kegiatan": "IPS",
+        "tipe": "mapel"
+      },
+      {
+        "waktu": "12.00 - 12.30",
+        "kegiatan": "Istirahat 2",
+        "tipe": "istirahat"
+      },
+      {
+        "waktu": "12.30 - 13.10",
+        "kegiatan": "IPS",
+        "tipe": "mapel"
+      }
+    ],
+    "Kamis": [
+      {
+        "waktu": "07.30 - 09.30",
+        "kegiatan": "Kokurikuler",
+        "tipe": "kegiatan"
+      },
+      {
+        "waktu": "09.30 - 10.10",
+        "kegiatan": "IPA",
+        "tipe": "mapel"
+      },
+      {
+        "waktu": "10.10 - 10.40",
+        "kegiatan": "Istirahat 1",
+        "tipe": "istirahat"
+      },
+      {
+        "waktu": "10.40 - 11.20",
+        "kegiatan": "IPA",
+        "tipe": "mapel"
+      },
+      {
+        "waktu": "11.20 - 12.00",
+        "kegiatan": "Matematika",
+        "tipe": "mapel"
+      },
+      {
+        "waktu": "12.00 - 12.30",
+        "kegiatan": "Istirahat 2",
+        "tipe": "istirahat"
+      },
+      {
+        "waktu": "12.30 - 13.10",
+        "kegiatan": "Matematika",
+        "tipe": "mapel"
+      }
+    ],
+    "Jumat": [
+      {
+        "waktu": "07.00 - 07.30",
+        "kegiatan": "Literasi Agama",
+        "tipe": "kegiatan"
+      },
+      {
+        "waktu": "07.30 - 09.30",
+        "kegiatan": "Kokurikuler",
+        "tipe": "kegiatan"
+      },
+      {
+        "waktu": "09.30 - 10.00",
+        "kegiatan": "Istirahat",
+        "tipe": "istirahat"
+      },
+      {
+        "waktu": "10.00 - 11.20",
+        "kegiatan": "Bhs. Indonesia",
+        "tipe": "mapel"
+      }
+    ],
+    "Sabtu": [
+      {
+        "waktu": "07.00 - 07.30",
+        "kegiatan": "Senam",
+        "tipe": "kegiatan"
+      },
+      {
+        "waktu": "07.30 - 08.50",
+        "kegiatan": "PJOK",
+        "tipe": "mapel"
+      },
+      {
+        "waktu": "08.50 - 10.10",
+        "kegiatan": "Informatika",
+        "tipe": "mapel"
+      },
+      {
+        "waktu": "10.10 - 10.30",
+        "kegiatan": "Istirahat 1",
+        "tipe": "istirahat"
+      },
+      {
+        "waktu": "10.30 - 11.50",
+        "kegiatan": "Kokurikuler",
+        "tipe": "kegiatan"
+      },
+      {
+        "waktu": "11.50 - 12.30",
+        "kegiatan": "Istirahat 2",
+        "tipe": "istirahat"
+      },
+      {
+        "waktu": "12.30 - 13.50",
+        "kegiatan": "Kokurikuler",
+        "tipe": "kegiatan"
+      }
+    ]
+  },
+  "jadwal_piket": {
+    "Senin": [
+      "Azlina",
+      "Laila",
+      "Hanif",
+      "Rafi",
+      "Kila"
+    ],
+    "Selasa": [
+      "Farah",
+      "Nakica",
+      "Sakira",
+      "Lihun"
+    ],
+    "Rabu": [
+      "Haura",
+      "Naella",
+      "Fais",
+      "Fatur",
+      "Amanda",
+      "Najwa"
+    ],
+    "Kamis": [
+      "Zahira",
+      "Adam",
+      "Hana",
+      "Fikri",
+      "Ibas"
+    ],
+    "Jumat": [
+      "Keysha",
+      "Keyza",
+      "Farez",
+      "Fajrin",
+      "Aufar"
+    ],
+    "Sabtu": [
+      "Lulu",
+      "April",
+      "Fariz",
+      "Isran",
+      "Astrid",
+      "Fadel"
+    ]
+  }
+}
